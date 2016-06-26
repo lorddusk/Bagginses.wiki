@@ -1,5 +1,6 @@
 ## A bit about how the bag descriptions work.
 
+Descriptions can be changed in descriptions.json
 Looks like this:
 
     {
