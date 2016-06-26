@@ -2,13 +2,10 @@
 
 Looks like this:
 
-  {
-    
-     "color": "black",
-    
-     "description": ""
-
-  }
+    {
+        "color": "black",
+        "description": ""
+    }
 
 Change the part after "description": to change that colours description (shown when mousing over item).
 
